@@ -18,8 +18,51 @@
         <div id="menu-container"></div>
         <!-- Add Items Here -->
 
-    </main>
+        <div id="order-container"></div>
+        <!-- Add Orders Here -->
 
+    </main>
+    
+    <div id="payment-modal">
+        <div class="modal-inner">
+            <h3>Enter card details</h3>
+            
+            <form id="payment-form">
+                
+                <input 
+                    type="text" 
+                    name="fullName" 
+                    placeholder="Enter your name" 
+                    aria-label="Full Name"
+                    required
+                >
+                <input 
+                    type="text" 
+                    name="cardNumber" 
+                    placeholder="Enter card number" 
+                    aria-label="Card Number"
+                    minlength="16"
+                    maxlength="16"
+                    pattern="[0-9]+"
+                    inputmode="numeric"
+                    required
+                >
+                <input 
+                    type="text"
+                    name="cvv" 
+                    placeholder="Enter CVV" 
+                    aria-label="CVV"
+                    minlength="3"
+                    maxlength="3"
+                    pattern="[0-9]+"
+                    inputmode="numeric"
+                    required
+                >
+                
+                <button type="submit" class="pay-btn">Pay</button>
+                
+            </form>
+    </div>
     <script src="index.js" type="module"></script>
 </body>
 </html>

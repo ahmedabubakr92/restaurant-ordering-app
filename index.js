@@ -19,7 +19,7 @@ function getMenuHtml(){
             <div class="item-text">
                 <h3>${item.name}</h3>
                 <p class="item-ingredients">${item.ingredients.join(', ')}</p>
-                <h3>$${item.price}</h3>
+                <p class="item-price">$${item.price}</p>
             </div>
             <button class="add-btn" data-add="${item.id}">+</button>
 

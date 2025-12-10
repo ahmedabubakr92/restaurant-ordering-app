@@ -1,0 +1,92 @@
+/* General Style */
+body {
+    font-family: 'Smythe', sans-serif;
+    margin: 0;
+    background-color: #F5F5F5;
+}
+
+header {
+    background-image: url("/images/header-img.png");
+    background-size: cover;
+    background-position: center;
+    height: 167px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    color: #F5F5F5;
+    padding-left: 45px;
+    gap: 6px;
+}
+
+header h1,
+header p {
+    margin: 0;
+}
+
+header h1 {
+    font-size: 39px;
+}
+
+header p {
+    font-size: 23px;
+}
+
+#menu-container {
+    display: flex;
+    flex-direction: column;
+    padding: 0 45px;
+    /* margin-top: 45px; */
+}
+
+.menu-item {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    border-bottom: 1px solid #D2D2D2;
+    padding: 50px 0;
+
+}
+
+.item-emoji {
+    font-size: 80px;
+}
+
+.item-text {
+    padding-left: 31px;
+    display: flex;
+    flex-direction: column;
+}
+
+.item-text h3 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.item-ingredients {
+    margin-top: 4px;
+    font-size: 16px;
+    color: #8B8B8B;
+}
+
+.item-price {
+    font-size: 20px;
+    margin: 0;
+}
+
+.add-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid #3C3C3C;
+    color: #3C3C3C;
+    background-color: #F5F5F5;
+    font-size: 32px;
+    font-weight: 200;
+    cursor: pointer;
+    margin-left: auto;
+}
+
+.add-btn:hover {
+    background-color: white;
+}
